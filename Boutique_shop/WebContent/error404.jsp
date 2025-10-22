@@ -1,0 +1,8 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<html>
+<head><title>Page Not Found</title></head>
+<body>
+    <h1>404 - Page Not Found</h1>
+    <p>The requested page does not exist.</p>
+</body>
+</html>
